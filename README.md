@@ -20,6 +20,8 @@ Bienvenido al repositorio oficial de evidencias y entregables de mi formación e
   - Reconstrucción paso a paso desde el Día 0, señales tempranas, controles omitidos y aceleración del impacto mediante Inteligencia Artificial.
 - 🛡️ **Laboratorio 2:** [Investigación de Incidentes — Caso Kali365 & Abuso de Tokens OAuth](02-analisis-adversario-y-laboratorios/01-laboratorio-kali365-oauth/ANALISIS_DEFENSIVO_KALI365.md)
   - Desglose en 4 pilares (*Prevenir, Detectar, Contener, Recuperar*), PhaaS y protección de agentes de IA corporativos.
+- 🤖 **Laboratorio 3:** [Auditoría y Resiliencia en Agentes de IA — DVAA & HackMyAgent](02-analisis-adversario-y-laboratorios/03-laboratorio-dvaa-hackmyagent/ANALISIS_AUDITORIA_AGENTES_IA.md)
+  - Comparativa objetiva *Antes vs. Después* (LegacyBot :7003 vs SecureBot :7001): de 100% de éxito del atacante a 0% de riesgo mediante controles defensivos y principio de mínimo privilegio.
 
 ---
 
