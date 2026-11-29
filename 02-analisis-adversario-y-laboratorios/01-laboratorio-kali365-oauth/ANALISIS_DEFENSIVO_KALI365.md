@@ -20,12 +20,14 @@ En esta carpeta se encuentran disponibles todos los artefactos estructurados par
 * 📊 **Diagrama de Flujo Visual (Infografía HD):** [`kali365-flujo.png`](kali365-flujo.png)
 * 🛠️ **Modelo Editable de Attack Flow Builder:** [`kali365-modelo.afb`](kali365-modelo.afb)
 * 📋 **Esquema Estándar STIX 2.1 Attack Flow:** [`Kali365_AttackFlow_v3_Proactivo.json`](Kali365_AttackFlow_v3_Proactivo.json)
-* 🖼️ **Diapositivas de Presentación en Alta Resolución (1920×1080 px):**
-  - [Slide 1: Portada y Hook del Caso](presentacion/slide_01_portada.png)
-  - [Slide 2: Anatomía de la Intrusión (Fases F0 a F5)](presentacion/slide_02_cadena_intrusion.png)
-  - [Slide 3: El Factor Multiplicador: IA Delegada y RAG](presentacion/slide_03_puente_ia.png)
-  - [Slide 4: Los 3 Puntos Críticos de Ruptura (¿Resistiríamos?)](presentacion/slide_04_rupturas_proactivas.png)
-  - [Slide 5: Implementación Técnica, Detección KQL y Conclusiones](presentacion/slide_05_soc_y_conclusiones.png)
+* 🖼️ **Diapositivas de Presentación Visual y Dinámica (1920×1080 px · 7 Slides con Mockups y Stickers):**
+  - [Slide 1: Portada y Alerta CTI con Notificación Móvil](presentacion/slide_01_portada.png)
+  - [Slide 2: Mockup de Correo SharePoint Cifrado y Portal devicelogin](presentacion/slide_02_trampa_phishing.png)
+  - [Slide 3: Mockup de Token JWT OAuth 2.0 y Evasión en Exchange](presentacion/slide_03_robo_tokens.png)
+  - [Slide 4: Mockup de Chat Microsoft Copilot y Velocímetro de Exfiltración](presentacion/slide_04_factor_ia.png)
+  - [Slide 5: Los 3 Candados Defensivos y Sello de Cadena Rota](presentacion/slide_05_candados_defensa.png)
+  - [Slide 6: Terminal de SOC con Detección KQL y Respuesta PowerShell](presentacion/slide_06_soc_codigo.png)
+  - [Slide 7: Checklist de Lecciones y Manifiesto de Ciberdefensa](presentacion/slide_07_cierre_manifiesto.png)
 
 ---
 
