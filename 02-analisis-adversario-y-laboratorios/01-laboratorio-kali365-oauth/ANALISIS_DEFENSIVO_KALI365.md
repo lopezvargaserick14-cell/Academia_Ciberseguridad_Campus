@@ -20,6 +20,12 @@ En esta carpeta se encuentran disponibles todos los artefactos estructurados par
 * 📊 **Diagrama de Flujo Visual (Infografía HD):** [`kali365-flujo.png`](kali365-flujo.png)
 * 🛠️ **Modelo Editable de Attack Flow Builder:** [`kali365-modelo.afb`](kali365-modelo.afb)
 * 📋 **Esquema Estándar STIX 2.1 Attack Flow:** [`Kali365_AttackFlow_v3_Proactivo.json`](Kali365_AttackFlow_v3_Proactivo.json)
+* 🖼️ **Diapositivas de Presentación en Alta Resolución (1920×1080 px):**
+  - [Slide 1: Portada y Hook del Caso](presentacion/slide_01_portada.png)
+  - [Slide 2: Anatomía de la Intrusión (Fases F0 a F5)](presentacion/slide_02_cadena_intrusion.png)
+  - [Slide 3: El Factor Multiplicador: IA Delegada y RAG](presentacion/slide_03_puente_ia.png)
+  - [Slide 4: Los 3 Puntos Críticos de Ruptura (¿Resistiríamos?)](presentacion/slide_04_rupturas_proactivas.png)
+  - [Slide 5: Implementación Técnica, Detección KQL y Conclusiones](presentacion/slide_05_soc_y_conclusiones.png)
 
 ---
 
