@@ -20,8 +20,10 @@ Bienvenido al repositorio oficial de evidencias y entregables de mi formación e
   - Reconstrucción paso a paso desde el Día 0, señales tempranas, controles omitidos y aceleración del impacto mediante Inteligencia Artificial.
 - 🛡️ **Laboratorio 2 / Semana 3:** [Modelado Attack Flow y Defensa Proactiva — Caso Kali365 (Token Bingo)](02-analisis-adversario-y-laboratorios/01-laboratorio-kali365-oauth/ANALISIS_DEFENSIVO_KALI365.md)
   - Modelado formal en grafo de secuencia STIX 2.1 con MITRE ATT&CK, D3FEND y ATLAS. Incluye archivo editable (`kali365-modelo.afb`), esquema estándar (`Kali365_AttackFlow_v3_Proactivo.json`), infografía visual del flujo (`kali365-flujo.png`), los 3 puntos de ruptura ("¿Resistiríamos?"), reglas de detección KQL para SOC, políticas de Entra ID y guion de 90 segundos.
+  - 🎨 **Presentación de Alto Impacto (1920×1080):** [7 Diapositivas Visuales para LinkedIn / Pitch](02-analisis-adversario-y-laboratorios/01-laboratorio-kali365-oauth/presentacion/)
 - 🤖 **Laboratorio 3:** [Auditoría y Resiliencia en Agentes de IA — DVAA & HackMyAgent](02-analisis-adversario-y-laboratorios/03-laboratorio-dvaa-hackmyagent/ANALISIS_AUDITORIA_AGENTES_IA.md)
   - Comparativa objetiva *Antes vs. Después* (LegacyBot :7003 vs SecureBot :7001): de 100% de éxito del atacante a 0% de riesgo mediante controles defensivos y principio de mínimo privilegio.
+  - 🎨 **Presentación de Alto Impacto (1920×1080):** [6 Diapositivas Forenses con Capturas de Kali Linux para LinkedIn](02-analisis-adversario-y-laboratorios/03-laboratorio-dvaa-hackmyagent/presentacion/)
 
 ---
 
