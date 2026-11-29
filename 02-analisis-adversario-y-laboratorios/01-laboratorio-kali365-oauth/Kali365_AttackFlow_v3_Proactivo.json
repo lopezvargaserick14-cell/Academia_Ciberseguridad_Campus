@@ -1,0 +1,1002 @@
+{
+  "type": "bundle",
+  "id": "bundle--ba80b215-62b3-4673-92e5-0fd3569225cd",
+  "objects": [
+    {
+      "type": "extension-definition",
+      "id": "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "spec_version": "2.1",
+      "created": "2022-08-02T19:34:35.143Z",
+      "modified": "2022-08-02T19:34:35.143Z",
+      "name": "Attack Flow",
+      "description": "Extends STIX 2.1 with features to create Attack Flows.",
+      "created_by_ref": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "schema": "https://center-for-threat-informed-defense.github.io/attack-flow/stix/attack-flow-schema-2.0.0.json",
+      "version": "2.0.0",
+      "extension_types": [
+        "new-sdo"
+      ]
+    },
+    {
+      "type": "identity",
+      "id": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "spec_version": "2.1",
+      "created": "2022-08-02T19:34:35.143Z",
+      "modified": "2022-08-02T19:34:35.143Z",
+      "created_by_ref": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "name": "MITRE Center for Threat-Informed Defense",
+      "identity_class": "organization"
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "AI Cyber Defense Academy",
+      "identity_class": "organization"
+    },
+    {
+      "type": "attack-flow",
+      "spec_version": "2.1",
+      "id": "attack-flow--70e24050-9471-4f4c-8e9c-910a382d3562",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Kali365 · v3 con tácticas, técnicas y capa proactiva visible",
+      "description": "Caso Kali365 (phishing como servicio). Versión 3: añade la capa proactiva visible (notas por fase F0-F5 y controles como course-of-action conectados con relationship 'mitigates'). Incluye técnicas y tácticas de MITRE ATT&CK Enterprise (ficha del software Kali365, v20, modificada 31-jul-2026) y MITRE ATLAS (atlas-data 2026.07). Cada acción indica la confianza del mapeo: Confirmada (MITRE la asocia a Kali365), Probable (inferida del comportamiento descrito por las fuentes) o Posible (nodo hipotético). Fuentes del caso: FBI IC3 I-052126-PSA (21-may-2026) y MITRE ATT&CK. Elaborado 13-nov-2026. TLP:CLEAR.",
+      "scope": "campaign",
+      "start_refs": [
+        "attack-action--fea1e76e-7e41-461f-bff8-27ccd87315e4"
+      ],
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--fea1e76e-7e41-461f-bff8-27ccd87315e4",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F0] Alquila el kit y prepara señuelos con IA",
+      "description": "[HECHO] Kit por suscripción vía Telegram con señuelos generados con IA (FBI). Técnica: T1683.001 Generate Content: Written Content · Táctica: TA0042 Resource Development · Mapeo: Confirmada (MITRE). Complementarias: T1102 Web Service (TA0011, Confirmada: panel vía Telegram); ATLAS AML.T0016.002 Obtain Capabilities: Generative AI (AML.TA0003, Probable).",
+      "confidence": 100,
+      "technique_id": "T1683.001",
+      "tactic_id": "TA0042",
+      "effect_refs": [
+        "attack-action--4253b464-92e8-49f0-b2d2-a5d59881f713"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--4253b464-92e8-49f0-b2d2-a5d59881f713",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F1] Envía correo que suplanta servicios de documentos",
+      "description": "[HECHO] Suplanta SharePoint, OneDrive, Teams, DocuSign o Adobe Sign (FBI, MITRE). Técnica: T1566.002 Phishing: Spearphishing Link · Táctica: TA0001 Initial Access · Mapeo: Confirmada. Complementarias: T1566.001 Spearphishing Attachment (Confirmada); ATLAS AML.T0052.000 Spearphishing via Social Engineering LLM (AML.TA0004, Probable).",
+      "confidence": 100,
+      "technique_id": "T1566.002",
+      "tactic_id": "TA0001",
+      "effect_refs": [
+        "attack-action--e0787468-fc3b-4a9a-b4f0-a1fd7460ca79",
+        "attack-action--a8372683-1f0c-4419-a3f7-95c34b488c58"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--e0787468-fc3b-4a9a-b4f0-a1fd7460ca79",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F1] Muestra un código y pide pegarlo en la página real",
+      "description": "[HECHO] La página genera un código de dispositivo legítimo y pide copiarlo en la página real de Microsoft (FBI, MITRE). Técnica: T1204.004 User Execution: Malicious Copy and Paste · Táctica: TA0002 Execution · Mapeo: Confirmada. Complementarias: T1204.001 Malicious Link y T1059.007 JavaScript (copia el código al portapapeles), ambas Confirmadas.",
+      "confidence": 100,
+      "technique_id": "T1204.004",
+      "tactic_id": "TA0002",
+      "effect_refs": [
+        "attack-condition--cd6efd78-3207-4e90-a97b-c04dc4ce7147"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--2a1b2cea-eb54-4729-8b5b-8a306ec43b9a",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F2] Obtiene autorización y captura los tokens",
+      "description": "[HECHO] Con el código y el MFA real de la víctima, el dispositivo del atacante queda autorizado y recibe tokens OAuth de acceso y renovación (FBI). Técnica: T1528 Steal Application Access Token · Táctica: TA0006 Credential Access · Mapeo: Confirmada.",
+      "confidence": 100,
+      "technique_id": "T1528",
+      "tactic_id": "TA0006",
+      "effect_refs": [
+        "attack-action--b91a0909-4014-4a7b-8641-eb7abc05e855"
+      ],
+      "asset_refs": [
+        "attack-asset--7772918b-f6a3-4109-9492-00d8d2b7ff4e"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--b91a0909-4014-4a7b-8641-eb7abc05e855",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F2] Usa los tokens para entrar sin contraseña ni MFA",
+      "description": "[HECHO] Accede a Outlook, Teams y OneDrive sin contraseña ni nuevo MFA (FBI). Técnica: T1550.001 Use Alternate Authentication Material: Application Access Token · Táctica: TA0005 Defense Evasion (también TA0008) · Mapeo: Probable (MITRE la asocia al módulo de administración del kit).",
+      "confidence": 100,
+      "technique_id": "T1550.001",
+      "tactic_id": "TA0005",
+      "effect_refs": [
+        "attack-operator--f1d4c3bc-c3bb-4ea1-8240-92379bab4ca2"
+      ],
+      "asset_refs": [
+        "attack-asset--7772918b-f6a3-4109-9492-00d8d2b7ff4e"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--a8372683-1f0c-4419-a3f7-95c34b488c58",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F2] Variante: intercepta la sesión y roba cookies",
+      "description": "[HECHO] La página actúa como intermediaria con el servicio legítimo y captura cookies que el atacante reutiliza (MITRE). Técnica: T1539 Steal Web Session Cookie · Táctica: TA0006 Credential Access · Mapeo: Confirmada. Complementarias: T1557 Adversary-in-the-Middle, T1185 Browser Session Hijacking y T1090 Proxy (Confirmadas).",
+      "confidence": 100,
+      "technique_id": "T1539",
+      "tactic_id": "TA0006",
+      "effect_refs": [
+        "attack-operator--f1d4c3bc-c3bb-4ea1-8240-92379bab4ca2"
+      ],
+      "asset_refs": [
+        "attack-asset--9bf9597a-f368-459f-a9a1-5622f781e9c4"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--6b491813-affb-4116-885b-30b0218e300f",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F3] Crea reglas que borran alertas de seguridad",
+      "description": "[HECHO] Modifica reglas del buzón para borrar notificaciones antes de que la víctima las vea (MITRE). Técnica: T1564.008 Hide Artifacts: Email Hiding Rules · Táctica: TA0005 Defense Evasion · Mapeo: Confirmada.",
+      "confidence": 100,
+      "technique_id": "T1564.008",
+      "tactic_id": "TA0005",
+      "effect_refs": [
+        "attack-condition--35eec2a0-6450-4ee9-aee8-9511e926941d"
+      ],
+      "asset_refs": [
+        "attack-asset--742bf847-350d-406b-987a-7df13342bc08"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--ef4c263e-8ee6-4eb3-82d5-9ed17250b87c",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F4] Lee y enumera buzones",
+      "description": "[HECHO] Enumera buzones vía Graph y accede al correo de la víctima (MITRE). Técnica: T1087.003 Account Discovery: Email Account · Táctica: TA0007 Discovery · Mapeo: Confirmada. Complementarias: T1071.001 Web Protocols (Confirmada); T1114.002 Remote Email Collection (TA0009, Probable).",
+      "confidence": 100,
+      "technique_id": "T1087.003",
+      "tactic_id": "TA0007",
+      "effect_refs": [
+        "attack-action--6eb3ede0-2143-499c-a754-be7c90f0ff2b",
+        "attack-action--53f24991-4921-4829-b897-c1f9d3a3a67d",
+        "attack-action--be727843-7951-4dba-ae61-61a8ab46c6be"
+      ],
+      "asset_refs": [
+        "attack-asset--742bf847-350d-406b-987a-7df13342bc08"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--6eb3ede0-2143-499c-a754-be7c90f0ff2b",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F4] Busca credenciales y llaves de API",
+      "description": "[HECHO] Busca frases semilla y llaves de API en los correos (MITRE). Técnica: T1552.001 Unsecured Credentials: Credentials In Files · Táctica: TA0006 Credential Access · Mapeo: Confirmada. Equivalente ATLAS: AML.T0055 Unsecured Credentials (AML.TA0013, Probable).",
+      "confidence": 100,
+      "technique_id": "T1552.001",
+      "tactic_id": "TA0006",
+      "effect_refs": [
+        "attack-action--5b4425c1-f2cf-4d82-8932-c5316e02b1a1"
+      ],
+      "asset_refs": [
+        "attack-asset--00174d6b-09ee-4281-82ff-bd4d42448914"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--53f24991-4921-4829-b897-c1f9d3a3a67d",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F4] La IA del kit redacta respuestas para fraude BEC",
+      "description": "[HECHO] Un modelo de IA integrado al kit evalúa correos y redacta respuestas a la medida para fraude de correo empresarial (MITRE). Técnica: T1683.001 Generate Content: Written Content · Táctica: TA0042 Resource Development · Mapeo: Confirmada. Complementaria ATLAS: AML.T0052.000 Spearphishing via Social Engineering LLM (AML.TA0004 / AML.TA0015, Probable).",
+      "confidence": 100,
+      "technique_id": "T1683.001",
+      "tactic_id": "TA0042",
+      "effect_refs": [
+        "attack-condition--a56e1610-a9e2-4712-adab-30101459a3ce"
+      ],
+      "asset_refs": [
+        "attack-asset--742bf847-350d-406b-987a-7df13342bc08",
+        "attack-asset--b7900566-33ce-41e3-a25e-f6f418f9192e"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--5b4425c1-f2cf-4d82-8932-c5316e02b1a1",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F4] [HIPÓTESIS] Usa llaves de servicios de IA robadas",
+      "description": "[HIPÓTESIS] Usa llaves de plataformas de IA halladas en el buzón. La fuente no lo dice. Técnica: AML.T0012 Valid Accounts · Táctica: AML.TA0004 Initial Access · Mapeo: Posible. Complementaria: AML.T0040 AI Model Inference API Access (AML.TA0000, Posible).",
+      "confidence": 70,
+      "technique_id": "AML.T0012",
+      "tactic_id": "AML.TA0004",
+      "effect_refs": [
+        "attack-operator--8afeaae2-9e23-4f0d-b62c-11efb1d8dbf0"
+      ],
+      "asset_refs": [
+        "attack-asset--028a0c8c-e255-4825-b955-76bfa970398e"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--be727843-7951-4dba-ae61-61a8ab46c6be",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F4] [HIPÓTESIS] Abusa del asistente de IA conectado",
+      "description": "[HIPÓTESIS] Con la identidad robada consulta al asistente o agente con acceso delegado para reunir información. La fuente no lo dice. Técnica: AML.T0085 Data from AI Services · Táctica: AML.TA0009 Collection · Mapeo: Posible. Subtécnicas: .000 RAG Databases y .001 AI Agent Tools.",
+      "confidence": 70,
+      "technique_id": "AML.T0085",
+      "tactic_id": "AML.TA0009",
+      "effect_refs": [
+        "attack-operator--8afeaae2-9e23-4f0d-b62c-11efb1d8dbf0"
+      ],
+      "asset_refs": [
+        "attack-asset--8193457a-8f46-4d78-87d7-28c81d8c97c3"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--0bd74cdc-9116-4c3e-b8ff-53a6a7ea3e23",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F5] Ejecuta el fraude financiero",
+      "description": "[HECHO] El kit facilita fraude de correo empresarial (MITRE); la fuente no da cifras de pérdidas. Técnica: T1657 Financial Theft · Táctica: TA0040 Impact · Mapeo: Probable (MITRE no la lista en la ficha). Equivalente ATLAS: AML.T0048.000 External Harms: Financial Harm (AML.TA0011, Probable).",
+      "confidence": 100,
+      "technique_id": "T1657",
+      "tactic_id": "TA0040",
+      "effect_refs": [
+        "attack-condition--5e560e2f-e6b0-4119-9592-3a6c933442be"
+      ],
+      "asset_refs": [
+        "attack-asset--b7900566-33ce-41e3-a25e-f6f418f9192e"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "spec_version": "2.1",
+      "id": "attack-action--82c75b62-c6b2-475e-bb7f-683dbb2fc5a3",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "[F5] [HIPÓTESIS] Abusa del servicio de IA y genera costos",
+      "description": "[HIPÓTESIS] Consumo no autorizado de servicios de IA de la organización con las llaves o la identidad robadas. La fuente no lo dice. Técnica: AML.T0034 Cost Harvesting · Táctica: AML.TA0011 Impact · Mapeo: Posible.",
+      "confidence": 70,
+      "technique_id": "AML.T0034",
+      "tactic_id": "AML.TA0011",
+      "effect_refs": [
+        "attack-condition--b693a5e9-96c1-469d-b090-925d784515b6"
+      ],
+      "asset_refs": [
+        "attack-asset--028a0c8c-e255-4825-b955-76bfa970398e",
+        "attack-asset--8193457a-8f46-4d78-87d7-28c81d8c97c3"
+      ]
+    },
+    {
+      "type": "attack-asset",
+      "spec_version": "2.1",
+      "id": "attack-asset--742bf847-350d-406b-987a-7df13342bc08",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: Buzón de correo de Microsoft 365",
+      "description": "[HECHO] Correo de la víctima y otros buzones enumerados (Outlook)."
+    },
+    {
+      "type": "attack-asset",
+      "spec_version": "2.1",
+      "id": "attack-asset--7772918b-f6a3-4109-9492-00d8d2b7ff4e",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: Identidad y tokens OAuth de Microsoft 365",
+      "description": "[HECHO] Tokens de acceso y renovación que dan acceso persistente a Outlook, Teams y OneDrive."
+    },
+    {
+      "type": "attack-asset",
+      "spec_version": "2.1",
+      "id": "attack-asset--9bf9597a-f368-459f-a9a1-5622f781e9c4",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: Sesión del navegador (cookies)",
+      "description": "[HECHO] Cookies de sesión capturadas en la variante con página intermediaria."
+    },
+    {
+      "type": "attack-asset",
+      "spec_version": "2.1",
+      "id": "attack-asset--00174d6b-09ee-4281-82ff-bd4d42448914",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: Secretos guardados en correos",
+      "description": "[HECHO] Credenciales, frases semilla y llaves de API presentes en el buzón."
+    },
+    {
+      "type": "attack-asset",
+      "spec_version": "2.1",
+      "id": "attack-asset--028a0c8c-e255-4825-b955-76bfa970398e",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo de IA: Llaves de API de servicios de IA",
+      "description": "[HIPÓTESIS] Llaves de plataformas de IA enviadas o guardadas por correo."
+    },
+    {
+      "type": "attack-asset",
+      "spec_version": "2.1",
+      "id": "attack-asset--8193457a-8f46-4d78-87d7-28c81d8c97c3",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo de IA: Asistente o agente con acceso delegado",
+      "description": "[HIPÓTESIS] Asistente de IA conectado al correo, archivos y chats del usuario, con su memoria y herramientas."
+    },
+    {
+      "type": "attack-asset",
+      "spec_version": "2.1",
+      "id": "attack-asset--b7900566-33ce-41e3-a25e-f6f418f9192e",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: Decisiones de pago y relación con terceros",
+      "description": "[HECHO] Objetivo del fraude de correo empresarial: pagos, datos bancarios y confianza de clientes o proveedores."
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--cd6efd78-3207-4e90-a97b-c04dc4ce7147",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "¿La víctima ingresa el código en la página real y completa su MFA? [HECHO: así ocurre el ataque, según el FBI]",
+      "on_true_refs": [
+        "attack-condition--20e2ae31-1858-48e9-9337-c77f40e19410"
+      ]
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--20e2ae31-1858-48e9-9337-c77f40e19410",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "¿RESISTIRÍAMOS? [F2] ¿Existe una política de acceso condicional que bloquea el inicio de sesión por código de dispositivo, con excepciones auditadas? Prevenir: bloqueo del flujo, auditoría previa de uso legítimo y exclusión de cuentas de emergencia (FBI). Rompe: T1528. Evidencia de resistencia: política en modo aplicar, inventario de excepciones aprobado y registros de intentos bloqueados.",
+      "on_true_refs": [
+        "attack-condition--88043047-f1b5-4075-8ad3-9f53fae89bed"
+      ],
+      "on_false_refs": [
+        "attack-action--2a1b2cea-eb54-4729-8b5b-8a306ec43b9a"
+      ]
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--88043047-f1b5-4075-8ad3-9f53fae89bed",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "CADENA ROTA: el código no autoriza el dispositivo del atacante y no se emiten tokens. Ojo: no detiene la variante T1539 (robo de cookies)."
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--35eec2a0-6450-4ee9-aee8-9511e926941d",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "¿RESISTIRÍAMOS? [F3] ¿Detectamos en minutos reglas de buzón que borran alertas e inicios de sesión anómalos, y revocamos sesiones y tokens? Detectar/Contener: alerta de reglas nuevas + revocación inmediata (propuesto). Rompe: T1564.008 y el uso de T1550.001 / T1539. Evidencia de resistencia: alerta probada en cuenta de prueba con tiempo de detección y revocación medido.",
+      "on_true_refs": [
+        "attack-condition--04ef3904-8807-42de-bdae-a71972667b95"
+      ],
+      "on_false_refs": [
+        "attack-action--ef4c263e-8ee6-4eb3-82d5-9ed17250b87c"
+      ]
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--04ef3904-8807-42de-bdae-a71972667b95",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "CADENA ROTA: la sesión del atacante se revoca antes de explotar el buzón, sea por tokens o por cookies."
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--a56e1610-a9e2-4712-adab-30101459a3ce",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "¿RESISTIRÍAMOS? [F4] ¿Toda solicitud por correo de pago, cambio de cuenta bancaria o envío de datos sensibles se confirma por un canal distinto antes de ejecutarse? Contener: verificación humana fuera de banda (propuesto). Rompe: T1657 aunque T1683.001 produzca un correo convincente. Evidencia de resistencia: procedimiento vigente, registros de verificación y simulacros de fraude superados.",
+      "on_true_refs": [
+        "attack-condition--f66ffa39-67e6-47dd-9336-00adfd4b3662"
+      ],
+      "on_false_refs": [
+        "attack-action--0bd74cdc-9116-4c3e-b8ff-53a6a7ea3e23"
+      ]
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--f66ffa39-67e6-47dd-9336-00adfd4b3662",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "CADENA ROTA: el fraude se detiene aunque el correo esté redactado por IA de forma convincente."
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--5e560e2f-e6b0-4119-9592-3a6c933442be",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "IMPACTO [F5]: fraude de correo empresarial desde una cuenta legítima: pagos desviados o datos entregados al atacante."
+    },
+    {
+      "type": "attack-condition",
+      "spec_version": "2.1",
+      "id": "attack-condition--b693a5e9-96c1-469d-b090-925d784515b6",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "IMPACTO [F5] [HIPÓTESIS]: compromiso de sistemas de IA de la organización: costos no autorizados, exposición de datos de prompts, RAG o archivos, y acciones del agente con permisos delegados."
+    },
+    {
+      "type": "attack-operator",
+      "spec_version": "2.1",
+      "id": "attack-operator--f1d4c3bc-c3bb-4ea1-8240-92379bab4ca2",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR",
+      "effect_refs": [
+        "attack-action--6b491813-affb-4116-885b-30b0218e300f"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "spec_version": "2.1",
+      "id": "attack-operator--8afeaae2-9e23-4f0d-b62c-11efb1d8dbf0",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR",
+      "effect_refs": [
+        "attack-action--82c75b62-c6b2-475e-bb7f-683dbb2fc5a3"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--11e016dd-b916-4bb1-b07b-49bd5df1b1dd",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F0] PREVENIR · Convertir la inteligencia en decisión",
+      "description": "Exposición: nadie actúa cuando llega una alerta como la del FBI. Señal temprana: publicación de alertas y reportes sobre el kit. Prueba: medir días entre la alerta y la decisión tomada. Evidencia de resistencia: decisión registrada con responsable y fecha. Origen: Propuesto.",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--4d948623-d622-41c4-b397-9bdba53e6ab6",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F1] PREVENIR / DETECTAR · Nadie legítimo te pide pegar un código",
+      "description": "Exposición: usuarios entrenados a 'completar el MFA' sin preguntar quién lo pidió. Señal temprana: correos que piden copiar un código; reportes de usuarios. Prueba: simulación de concienciación autorizada. Evidencia de resistencia: la tasa de reporte supera la tasa de ingreso del código. Origen: Propuesto.",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--df0c00c6-e2b4-470a-9707-5b20ae75e9ae",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F2] PREVENIR · Bloquear el inicio de sesión por código de dispositivo (FBI)",
+      "description": "Exposición: el flujo por código está habilitado para todos. Control: política de acceso condicional que lo bloquea, auditoría previa del uso legítimo, bloqueo de transferencia de autenticación y exclusión de cuentas de emergencia. Señal temprana: inicios por código en usuarios que nunca lo usan. Prueba: intento desde cuenta de prueba que debe salir bloqueado. Evidencia de resistencia: política en modo aplicar y registro del bloqueo. Origen: Fuente (FBI).",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--a2bbf396-3b01-443e-a16b-7602db94d964",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F2] PREVENIR · MFA resistente a phishing contra la variante de cookies",
+      "description": "Exposición: el bloqueo del código no cubre la página intermediaria que roba cookies. Señal temprana: sesión reutilizada desde IP o dispositivo distinto al del inicio. Prueba: revisar qué usuarios aún tienen métodos de MFA phishables. Evidencia de resistencia: porcentaje de cuentas con métodos resistentes. Origen: Propuesto (requiere verificación por entorno).",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--e05f9d1a-7bb4-4999-a8a2-e010afc1e10d",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F3] DETECTAR / CONTENER · Alerta de reglas de buzón + revocación de sesiones y tokens",
+      "description": "Exposición: nadie vigila reglas nuevas ni sesiones. Señal temprana: regla que borra o mueve correos de seguridad; cliente desconocido en la sesión. Prueba: crear una regla inofensiva en cuenta de prueba y medir la alerta. Evidencia de resistencia: tiempo de detección y de revocación medido. Origen: Propuesto (MITRE describe el comportamiento).",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--f7939e00-b927-4df5-8128-2ab4099f5a5f",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F4] PREVENIR · Cero secretos en el correo y rotación de llaves (incluidas las de IA)",
+      "description": "Exposición: llaves de API y credenciales enviadas por correo. Señal temprana: uso de una llave desde IP o región nueva. Prueba: búsqueda periódica de secretos en buzones de muestra. Evidencia de resistencia: cero secretos activos hallados; llaves de corta vida. Origen: Propuesto.",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--d9a32cf7-f8f9-4faa-b934-d6016f78ecc7",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F4] CONTENER · Asistente de IA con mínimo privilegio, registro y aprobación humana",
+      "description": "Exposición: el asistente hereda acceso amplio al correo y archivos. Controles ATLAS relacionados: AML.M0024 AI Telemetry Logging, AML.M0028 AI Agent Tools Permissions Configuration y AML.M0032 Segmentation of AI Agent Components. Señal temprana: consultas masivas o atípicas al asistente. Prueba: revisar permisos efectivos del asistente y si sus consultas quedan registradas. Evidencia de resistencia: registro activo y acciones sensibles con aprobación humana. Origen: Propuesto.",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--412839e3-6b8d-4e94-90c6-8521b00ecad6",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F4] CONTENER · Verificación fuera de banda de pagos y datos bancarios",
+      "description": "Exposición: pagos aprobados solo por correo. Señal temprana: cambio de cuenta bancaria o urgencia inusual en un hilo. Prueba: simulacro de fraude con proveedor ficticio. Evidencia de resistencia: procedimiento vigente y simulacros superados. Origen: Propuesto.",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--afaf534d-99b8-4d8c-80be-ce3b737fd4ea",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F5] RECUPERAR · Preservar evidencia y reportar a IC3 (FBI)",
+      "description": "Guardar correos de phishing (encabezados y cuerpo), inicios sospechosos (hora, IP, ubicación) y dispositivos o sesiones no autorizados; reportar en ic3[.]gov. Prueba: ejercicio de mesa. Evidencia de resistencia: playbook probado. Origen: Fuente (FBI).",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--6975b8c2-cf32-4eba-9ba8-488a76b30453",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "[F5] CONTENER · Presupuestos y límites de uso en servicios de IA",
+      "description": "Exposición: llaves de IA sin cuotas ni alertas de gasto. Control ATLAS relacionado: AML.M0019 Control Access to AI Models and Data in Production, más límites de recursos por solicitud. Señal temprana: pico de consumo o costo. Prueba: verificar cuotas y alertas de gasto configuradas. Evidencia de resistencia: alerta de costo probada. Origen: Propuesto.",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ba452d81-fa5c-4e10-b75f-2a86e8faa300",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--11e016dd-b916-4bb1-b07b-49bd5df1b1dd",
+      "target_ref": "attack-action--fea1e76e-7e41-461f-bff8-27ccd87315e4",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--76fcfd7e-61c1-4d70-ac1f-93f07fbbdf1d",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--4d948623-d622-41c4-b397-9bdba53e6ab6",
+      "target_ref": "attack-action--4253b464-92e8-49f0-b2d2-a5d59881f713",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1c096e3b-b144-47cd-9bf2-ae9d06e46a30",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--4d948623-d622-41c4-b397-9bdba53e6ab6",
+      "target_ref": "attack-action--e0787468-fc3b-4a9a-b4f0-a1fd7460ca79",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b6452c71-5ca4-4818-bbaf-ba8f58ef1524",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--df0c00c6-e2b4-470a-9707-5b20ae75e9ae",
+      "target_ref": "attack-action--2a1b2cea-eb54-4729-8b5b-8a306ec43b9a",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ef6693b4-c783-4740-bce7-694d3ec1a556",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--a2bbf396-3b01-443e-a16b-7602db94d964",
+      "target_ref": "attack-action--a8372683-1f0c-4419-a3f7-95c34b488c58",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--471d581d-afc9-4984-a352-a04adc861eb0",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--e05f9d1a-7bb4-4999-a8a2-e010afc1e10d",
+      "target_ref": "attack-action--b91a0909-4014-4a7b-8641-eb7abc05e855",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--51f3bd1b-9b5d-4c06-97a4-d49a2e52101f",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--e05f9d1a-7bb4-4999-a8a2-e010afc1e10d",
+      "target_ref": "attack-action--6b491813-affb-4116-885b-30b0218e300f",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--99f65848-bb64-42e2-8220-1f432157ac75",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--f7939e00-b927-4df5-8128-2ab4099f5a5f",
+      "target_ref": "attack-action--6eb3ede0-2143-499c-a754-be7c90f0ff2b",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--01147f5e-a39c-4dc8-84f5-6afb1eed90c8",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--f7939e00-b927-4df5-8128-2ab4099f5a5f",
+      "target_ref": "attack-action--5b4425c1-f2cf-4d82-8932-c5316e02b1a1",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0c213987-9068-42c0-9283-3f6e68433783",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--d9a32cf7-f8f9-4faa-b934-d6016f78ecc7",
+      "target_ref": "attack-action--be727843-7951-4dba-ae61-61a8ab46c6be",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--94d8f401-5b69-4022-b97b-50579863375e",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--412839e3-6b8d-4e94-90c6-8521b00ecad6",
+      "target_ref": "attack-action--53f24991-4921-4829-b897-c1f9d3a3a67d",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bb1c9fff-dc50-422e-b790-6122519ae1ec",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--412839e3-6b8d-4e94-90c6-8521b00ecad6",
+      "target_ref": "attack-action--0bd74cdc-9116-4c3e-b8ff-53a6a7ea3e23",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1464ffb-aee4-4209-abc0-ab402a387041",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--afaf534d-99b8-4d8c-80be-ce3b737fd4ea",
+      "target_ref": "attack-action--0bd74cdc-9116-4c3e-b8ff-53a6a7ea3e23",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--29d8ebc5-194a-49c7-9587-d4d7cf3e1514",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--afaf534d-99b8-4d8c-80be-ce3b737fd4ea",
+      "target_ref": "attack-action--82c75b62-c6b2-475e-bb7f-683dbb2fc5a3",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--458d8454-a079-4536-9c8b-299ca63485c1",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--6975b8c2-cf32-4eba-9ba8-488a76b30453",
+      "target_ref": "attack-action--82c75b62-c6b2-475e-bb7f-683dbb2fc5a3",
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--a3269ddc-4aaa-4b2e-b12d-57e53ba95bed",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "abstract": "F0 · PREPARACIÓN — ventana proactiva ABIERTA",
+      "content": "El adversario prepara kit y señuelos fuera de nuestro entorno. Defendemos con inteligencia y reducción de exposición. Siguiente paso probable: enviar la campaña.",
+      "object_refs": [
+        "attack-action--fea1e76e-7e41-461f-bff8-27ccd87315e4"
+      ],
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--381f0d85-c252-4779-ac8f-228cff06c404",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "abstract": "F1 · CONTACTO — ventana proactiva ABIERTA",
+      "content": "El señuelo llega al usuario. Siguiente paso probable: que la víctima ingrese el código. Punto de decisión: C1.",
+      "object_refs": [
+        "attack-action--4253b464-92e8-49f0-b2d2-a5d59881f713",
+        "attack-action--e0787468-fc3b-4a9a-b4f0-a1fd7460ca79",
+        "attack-condition--cd6efd78-3207-4e90-a97b-c04dc4ce7147"
+      ],
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--10e4b95d-bd2e-493e-9309-90bb6853a0dc",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "abstract": "F2 · ENTRADA — ventana proactiva ABIERTA",
+      "content": "El adversario obtiene acceso (tokens o cookies). Punto de ruptura: R1 (no cubre la variante de cookies). Siguiente paso probable: ocultarse con reglas de buzón.",
+      "object_refs": [
+        "attack-condition--20e2ae31-1858-48e9-9337-c77f40e19410",
+        "attack-action--2a1b2cea-eb54-4729-8b5b-8a306ec43b9a",
+        "attack-action--b91a0909-4014-4a7b-8641-eb7abc05e855",
+        "attack-action--a8372683-1f0c-4419-a3f7-95c34b488c58"
+      ],
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--a3fbb9b4-a91e-4662-918c-858814b4a847",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "abstract": "F3 · CONSOLIDACIÓN — ventana proactiva ABIERTA",
+      "content": "Se oculta borrando alertas. Punto de ruptura: R2, el único que cubre ambas vías de entrada. Siguiente paso probable: explotar el buzón.",
+      "object_refs": [
+        "attack-action--6b491813-affb-4116-885b-30b0218e300f",
+        "attack-condition--35eec2a0-6450-4ee9-aee8-9511e926941d"
+      ],
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--8b80b680-6fc4-456f-90bc-2feac13d9ac2",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "abstract": "F4 · EXPANSIÓN Y USO — última oportunidad",
+      "content": "Usa el acceso: enumera, busca llaves, redacta fraude con IA y [HIPÓTESIS] abusa de servicios o asistentes de IA. Punto de ruptura: R3. Siguiente paso probable: ejecutar el fraude.",
+      "object_refs": [
+        "attack-action--ef4c263e-8ee6-4eb3-82d5-9ed17250b87c",
+        "attack-action--6eb3ede0-2143-499c-a754-be7c90f0ff2b",
+        "attack-action--53f24991-4921-4829-b897-c1f9d3a3a67d",
+        "attack-action--5b4425c1-f2cf-4d82-8932-c5316e02b1a1",
+        "attack-action--be727843-7951-4dba-ae61-61a8ab46c6be",
+        "attack-condition--a56e1610-a9e2-4712-adab-30101459a3ce"
+      ],
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--770da67d-678d-4d78-9d48-7305b5dc5b73",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "abstract": "F5 · IMPACTO — ventana proactiva CERRADA",
+      "content": "El daño ocurre. Desde aquí todo es reacción y recuperación.",
+      "object_refs": [
+        "attack-action--0bd74cdc-9116-4c3e-b8ff-53a6a7ea3e23",
+        "attack-action--82c75b62-c6b2-475e-bb7f-683dbb2fc5a3",
+        "attack-condition--5e560e2f-e6b0-4119-9592-3a6c933442be",
+        "attack-condition--b693a5e9-96c1-469d-b090-925d784515b6"
+      ],
+      "created_by_ref": "identity--143dd36e-fe80-457e-a1f1-a92f42b82cc7"
+    }
+  ]
+}

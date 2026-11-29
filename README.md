@@ -18,8 +18,8 @@ Bienvenido al repositorio oficial de evidencias y entregables de mi formación e
 ### 🔬 Sección 02: Análisis de Amenazas y Laboratorios
 - ⏱️ **Laboratorio 1:** [Ventana Proactiva — Caso Football Leaks / Manchester City](02-analisis-adversario-y-laboratorios/02-laboratorio-1-ventana-proactiva-football-leaks/VENTANA_PROACTIVA_FOOTBALL_LEAKS.md)
   - Reconstrucción paso a paso desde el Día 0, señales tempranas, controles omitidos y aceleración del impacto mediante Inteligencia Artificial.
-- 🛡️ **Laboratorio 2:** [Investigación de Incidentes — Caso Kali365 & Abuso de Tokens OAuth](02-analisis-adversario-y-laboratorios/01-laboratorio-kali365-oauth/ANALISIS_DEFENSIVO_KALI365.md)
-  - Desglose en 4 pilares (*Prevenir, Detectar, Contener, Recuperar*), PhaaS y protección de agentes de IA corporativos.
+- 🛡️ **Laboratorio 2 / Semana 3:** [Modelado Attack Flow y Defensa Proactiva — Caso Kali365 (Token Bingo)](02-analisis-adversario-y-laboratorios/01-laboratorio-kali365-oauth/ANALISIS_DEFENSIVO_KALI365.md)
+  - Modelado formal en grafo de secuencia STIX 2.1 con MITRE ATT&CK, D3FEND y ATLAS. Incluye archivo editable (`kali365-modelo.afb`), esquema estándar (`Kali365_AttackFlow_v3_Proactivo.json`), infografía visual del flujo (`kali365-flujo.png`), los 3 puntos de ruptura ("¿Resistiríamos?"), reglas de detección KQL para SOC, políticas de Entra ID y guion de 90 segundos.
 - 🤖 **Laboratorio 3:** [Auditoría y Resiliencia en Agentes de IA — DVAA & HackMyAgent](02-analisis-adversario-y-laboratorios/03-laboratorio-dvaa-hackmyagent/ANALISIS_AUDITORIA_AGENTES_IA.md)
   - Comparativa objetiva *Antes vs. Después* (LegacyBot :7003 vs SecureBot :7001): de 100% de éxito del atacante a 0% de riesgo mediante controles defensivos y principio de mínimo privilegio.
 
