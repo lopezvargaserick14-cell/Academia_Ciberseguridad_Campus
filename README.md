@@ -23,7 +23,10 @@ Bienvenido al repositorio oficial de evidencias y entregables de mi formación e
   - 🎨 **Presentación de Alto Impacto (1920×1080):** [7 Diapositivas Visuales para LinkedIn / Pitch](02-analisis-adversario-y-laboratorios/01-laboratorio-kali365-oauth/presentacion/)
 - 🤖 **Laboratorio 3:** [Auditoría y Resiliencia en Agentes de IA — DVAA & HackMyAgent](02-analisis-adversario-y-laboratorios/03-laboratorio-dvaa-hackmyagent/ANALISIS_AUDITORIA_AGENTES_IA.md)
   - Comparativa objetiva *Antes vs. Después* (LegacyBot :7003 vs SecureBot :7001): de 100% de éxito del atacante a 0% de riesgo mediante controles defensivos y principio de mínimo privilegio.
-  - 🎨 **Presentación de Alto Impacto (1920×1080):** [6 Diapositivas Forenses con Capturas de Kali Linux para LinkedIn](02-analisis-adversario-y-laboratorios/03-laboratorio-dvaa-hackmyagent/presentacion/)
+  - 🎨 **Presentación de Alto Impacto (1920×1080):** [6 Diapositivas Forenses (Entrega Privada)](02-analisis-adversario-y-laboratorios/03-laboratorio-dvaa-hackmyagent/presentacion/)
+- 🕵️‍♂️ **Investigador de Incidentes (Clase 3 · Caso COLCERT):** [Análisis Técnico-Investigativo — CyberCartel & CARLIYØS (`AL-20261029-124`)](02-analisis-adversario-y-laboratorios/04-laboratorio-2-investigador-colcert/INVESTIGACION_INCIDENTE_COLCERT_CARLIYOS.md)
+  - Reconstrucción técnica y comprensible de la operación multiagente de IA contra 400+ entidades financieras en LATAM, separando **Hechos Confirmados**, **Hipótesis** y **Vacíos de Información**, con mapeo completo MITRE ATT&CK, IoCs y controles defensivos.
+  - 🎨 **Presentación Visual Estilo GTA VI (1920×1080):** [6 Diapositivas para LinkedIn / Portafolio](02-analisis-adversario-y-laboratorios/04-laboratorio-2-investigador-colcert/presentacion/)
 
 ---
 
