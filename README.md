@@ -27,6 +27,8 @@ Bienvenido al repositorio oficial de evidencias y entregables de mi formación e
 - 🕵️‍♂️ **Investigador de Incidentes (Clase 3 · Caso COLCERT):** [Análisis Técnico-Investigativo — CyberCartel & CARLIYØS (`AL-20261029-124`)](02-analisis-adversario-y-laboratorios/04-laboratorio-2-investigador-colcert/INVESTIGACION_INCIDENTE_COLCERT_CARLIYOS.md)
   - Reconstrucción técnica y comprensible de la operación multiagente de IA contra 400+ entidades financieras en LATAM, separando **Hechos Confirmados**, **Hipótesis** y **Vacíos de Información**, con mapeo completo MITRE ATT&CK, IoCs y controles defensivos.
   - 🎨 **Presentación Visual Estilo GTA VI (1920×1080):** [6 Diapositivas para LinkedIn / Portafolio](02-analisis-adversario-y-laboratorios/04-laboratorio-2-investigador-colcert/presentacion/)
+- 📋 **Inteligencia de Amenazas — Resultado Final (Clase 12):** [Threat Intelligence Brief — Fortinet FortiClient EMS (`CVE-2026-21643`)](02-analisis-adversario-y-laboratorios/05-entregable-10-inteligencia-amenazas/BRIEF_INTELIGENCIA_AMENAZAS_FORTINET.md)
+  - Ciclo completo de inteligencia (PIR, evaluación de fuentes, modelado de la acción y MITRE ATT&CK) comunicado para dos audiencias: **Dirección (riesgo y decisión)** y **SOC/TI (operación y detección)**.
 
 ---
 
